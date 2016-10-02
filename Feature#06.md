@@ -1,0 +1,1 @@
+Esta mejora se realizará sobre la clase **Fraction** y crear un método de **multiplicación** en la clase Fraction 
