@@ -1,0 +1,1 @@
+Esta mejora se implementará sobre la clase **Fraction** y incluir el método **isEquivalente**. Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios
