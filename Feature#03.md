@@ -1,0 +1,1 @@
+Esta mejora se implementará sobre la clase **DecimalCollection** y consiste en desarrollar un método que devuelva el **tamaño** de una colección de doubles. 
