@@ -1,0 +1,1 @@
+Esta mejora se trata de la clase **Fraction** y añadir métodos **isPropia** e **isImpropia** en la clase Fraction. Las fracciones propias son aquellas cuyo numerador es menor que el denominador, y las fracciones impropias, el contrario.
